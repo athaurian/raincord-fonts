@@ -21,5 +21,5 @@ Hi. This repository contains font mappings and WOFF2/TTF files that replace Disc
 
 ## Mappings
 
-- **`ggsans`** and **`ABCGintoNord`** (all weights and italics) → **Geist**
-- **`ggmono`** → **Geist Mono**
+- **`ggsans`** and **`ABCGintoNord`** (all weights and italics) → **Geist**.
+- **`ggmono`** → **Geist Mono**.
